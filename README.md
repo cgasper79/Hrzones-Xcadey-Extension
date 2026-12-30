@@ -72,6 +72,19 @@ adb install -r hrZones/build/outputs/apk/alpha800/debug/hrZones-alpha800-debug.a
 ./gradlew :hrZones:assembleDevelopmentDebug
 ```
 
+### Signed APK from GitHub Actions
+
+The `Signed APK` workflow builds `:hrZones:assembleAlpha800Release` on pushes to `main` and on manual runs. It uploads `hrZones-alpha800-release` as a downloadable workflow artifact.
+
+Add these repository Actions secrets under **Settings → Secrets and variables → Actions**:
+
+- `ANDROID_KEYSTORE_BASE64` — the keystore file encoded as Base64.
+- `ANDROID_KEYSTORE_PASSWORD` — the keystore password.
+- `ANDROID_KEY_ALIAS` — the signing key alias.
+- `ANDROID_KEY_PASSWORD` — the signing key password.
+
+For example, encode the keystore on Linux with `base64 -w 0 release.jks`. Keep a secure backup of this keystore: future APK updates must use the same signing key. Without signing environment variables, local release builds remain unsigned.
+
 ## Setup on Alpha 800
 
 1. Install the APK on your Alpha 800.
