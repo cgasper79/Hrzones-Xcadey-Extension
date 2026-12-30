@@ -1,0 +1,30 @@
+# Gradle
+.gradle/
+**/build/
+build/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+captures/
+.navigation/
+.externalNativeBuild/
+.cxx/
+
+# Local environment & signing secrets
+local.properties
+*.jks
+*.keystore
+
+# Generated Android artifacts (APKs, AABs, signed release output folders)
+*.apk
+*.ap_
+*.aab
+output-metadata.json
+hrZones/alpha800/
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log
+*.hprof

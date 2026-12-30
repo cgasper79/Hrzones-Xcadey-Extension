@@ -1,0 +1,27 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <queries>
+        <package android:name="${hostPackage}" />
+    </queries>
+
+    <application
+        android:name=".HrZonesApp"
+        android:allowBackup="true"
+        android:label="Zonas FC Alpha 800"
+        android:icon="@drawable/ic_extension_icon"
+        android:roundIcon="@drawable/ic_extension_icon"> <!-- Opcional: icono redondo -->
+
+        <service
+            android:name=".HrZonesExtension"
+            android:exported="true"
+            android:permission="com.xcadey.bike_computer.permission.BIND_XCADEY_EXTENSION">
+            <intent-filter>
+                <action android:name="com.xcadey.sdk.action.EXTENSION" />
+            </intent-filter>
+            <meta-data
+                android:name="com.xcadey.sdk.EXTENSION_INFO"
+                android:resource="@xml/extension_info" />
+        </service>
+
+    </application>
+</manifest>

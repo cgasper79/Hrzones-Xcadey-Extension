@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xcadey-extension id="hr-zones-fullscreen">
+    <permissions>
+        <permission id="LIVE_RIDE" />
+        <permission id="RIDER_PROFILE" />
+    </permissions>
+
+    <data-field
+        id="hr-zones-screen"
+        label="Tiempo en Zonas FC"
+        graphical="true"
+        description="Pantalla completa con tiempo y porcentaje en Z1-Z5"
+        showHeader="false"
+        showBorder="false"
+        inputs="heartRateBpm,elapsedSeconds,localClockSeconds,sunriseLocalSeconds,sunsetLocalSeconds" />
+
+    <ride-layout
+        id="hr-zones-page"
+        label="Zonas FC"
+        rows="1:1"
+        defaults="hr-zones-screen">
+        <cell
+            index="0"
+            showBorder="false"
+            cornerRadius="0" />
+    </ride-layout>
+</xcadey-extension>

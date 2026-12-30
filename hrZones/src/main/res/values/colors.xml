@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta de día (tema claro del sistema) -->
+    <color name="hr_bg">@color/hr_day_bg</color>
+    <color name="hr_text_primary">@color/hr_day_text_primary</color>
+    <color name="hr_text_secondary">@color/hr_day_text_secondary</color>
+    <color name="hr_progress_bg">@color/hr_day_progress_bg</color>
+
+    <color name="hr_badge_active_text">@color/hr_day_badge_active_text</color>
+    <color name="hr_badge_inactive_bg">@color/hr_day_badge_inactive_bg</color>
+    <color name="hr_badge_inactive_text">@color/hr_day_badge_inactive_text</color>
+
+    <color name="hr_z1">@color/hr_day_z1</color>
+    <color name="hr_z2">@color/hr_day_z2</color>
+    <color name="hr_z3">@color/hr_day_z3</color>
+    <color name="hr_z4">@color/hr_day_z4</color>
+    <color name="hr_z5">@color/hr_day_z5</color>
+
+    <!-- Paleta explícita de día (independiente de uiMode) -->
+    <color name="hr_day_bg">#FFFFFF</color>
+    <color name="hr_day_text_primary">#0F172A</color>
+    <color name="hr_day_text_secondary">#475569</color>
+    <color name="hr_day_progress_bg">#E2E8F0</color>
+
+    <color name="hr_day_badge_active_text">#FFFFFF</color>
+    <color name="hr_day_badge_inactive_bg">#CBD5E1</color>
+    <color name="hr_day_badge_inactive_text">#0F172A</color>
+
+    <color name="hr_day_z1">#64748B</color>
+    <color name="hr_day_z2">#2563EB</color>
+    <color name="hr_day_z3">#15803D</color>
+    <color name="hr_day_z4">#B45309</color>
+    <color name="hr_day_z5">#DC2626</color>
+
+    <!-- Paleta explícita de noche (independiente de uiMode) -->
+    <color name="hr_night_bg">#000000</color>
+    <color name="hr_night_text_primary">#FFFFFF</color>
+    <color name="hr_night_text_secondary">#94A3B8</color>
+    <color name="hr_night_progress_bg">#1E293B</color>
+
+    <color name="hr_night_badge_active_text">#000000</color>
+    <color name="hr_night_badge_inactive_bg">#334155</color>
+    <color name="hr_night_badge_inactive_text">#F8FAFC</color>
+
+    <color name="hr_night_z1">#8E9AAF</color>
+    <color name="hr_night_z2">#3B82F6</color>
+    <color name="hr_night_z3">#22C55E</color>
+    <color name="hr_night_z4">#F59E0B</color>
+    <color name="hr_night_z5">#EF4444</color>
+</resources>
