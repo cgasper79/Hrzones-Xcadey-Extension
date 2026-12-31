@@ -8,8 +8,8 @@
         android:name=".HrZonesApp"
         android:allowBackup="true"
         android:label="Zonas FC Alpha 800"
-        android:icon="@drawable/ic_extension_icon"
-        android:roundIcon="@drawable/ic_extension_icon"> <!-- Opcional: icono redondo -->
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round">
 
         <service
             android:name=".HrZonesExtension"
