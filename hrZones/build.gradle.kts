@@ -26,31 +26,9 @@ val currentVersionCode = (versionProps.getProperty("VERSION_CODE")?.toIntOrNull(
     }
 }
 
-val releaseStoreFile = providers.environmentVariable("ANDROID_KEYSTORE_PATH").orElse("").get()
-val releaseStorePassword = providers.environmentVariable("ANDROID_KEYSTORE_PASSWORD").orElse("").get()
-val releaseKeyAlias = providers.environmentVariable("ANDROID_KEY_ALIAS").orElse("").get()
-val releaseKeyPassword = providers.environmentVariable("ANDROID_KEY_PASSWORD").orElse("").get()
-val hasReleaseSigning = listOf(
-    releaseStoreFile,
-    releaseStorePassword,
-    releaseKeyAlias,
-    releaseKeyPassword
-).all(String::isNotBlank)
-
 android {
     namespace = "com.cgasper79.xcadey.hrzones"
     compileSdk = 36
-
-    signingConfigs {
-        if (hasReleaseSigning) {
-            create("release") {
-                storeFile = file(releaseStoreFile)
-                storePassword = releaseStorePassword
-                keyAlias = releaseKeyAlias
-                keyPassword = releaseKeyPassword
-            }
-        }
-    }
 
     defaultConfig {
         applicationId = "com.cgasper79.xcadey.hrzones"
@@ -62,14 +40,6 @@ android {
 
     buildFeatures {
         buildConfig = true
-    }
-
-    buildTypes {
-        getByName("release") {
-            if (hasReleaseSigning) {
-                signingConfig = signingConfigs.getByName("release")
-            }
-        }
     }
 
     flavorDimensions += "host"
